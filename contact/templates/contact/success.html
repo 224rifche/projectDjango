@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+    <div style="text-align: center; padding: 2rem;">
+        <h1 style="color: #28a745;">Message envoyé avec succès !</h1>
+        <p>Merci pour votre message. Nous vous répondrons dès que possible.</p>
+        <a href="{% url 'home' %}" style="display: inline-block; margin-top: 1rem; padding: 0.5rem 1rem; background-color: #007bff; color: white; text-decoration: none; border-radius: 4px;">
+            Retour à l'accueil
+        </a>
+    </div>
+{% endblock %}

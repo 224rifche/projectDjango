@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+    <h1>{{ title }}</h1>
+    
+    {% for article in articles %}
+        <article style="margin-bottom: 2rem; padding: 1rem; border: 1px solid #ddd; border-radius: 5px;">
+            <h2>{{ article.titre }}</h2>
+            <p>{{ article.contenu }}</p>
+        </article>
+    {% empty %}
+        <p>Aucun article disponible pour le moment.</p>
+    {% endfor %}
+{% endblock %}
